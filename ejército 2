@@ -1,0 +1,20 @@
+# --- ENTRADA ---
+cantidad_afiches = int(input("Ingrese la cantidad de afiches: "))
+precio_afiche = float(input("Ingrese el precio de impresion de cada afiche: "))
+cantidad_volantes = int(input("Ingrese la cantidad de volantes: "))
+precio_volante = float(input("Ingrese el precio de impresion de cada volante: "))
+porcentaje_impuesto = float(input("Ingrese el porcentaje de impuesto: "))
+
+# --- PROCESO ---
+costo_afiches = cantidad_afiches * precio_afiche
+costo_volantes = cantidad_volantes * precio_volante
+subtotal = costo_afiches + costo_volantes
+monto_impuesto = subtotal * (porcentaje_impuesto / 100)
+total_pagar = subtotal + monto_impuesto
+
+# --- SALIDA ---
+print("Costo total de los afiches:", round(costo_afiches, 2))
+print("Costo total de los volantes:", round(costo_volantes, 2))
+print("Subtotal de la impresion:", round(subtotal, 2))
+print("Monto del impuesto:", round(monto_impuesto, 2))
+print("Total por pagar:", round(total_pagar, 2))
