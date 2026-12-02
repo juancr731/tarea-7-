@@ -1,0 +1,18 @@
+# --- ENTRADA ---
+costo_transporte = float(input("Ingrese el costo total del transporte: "))
+costo_hospedaje = float(input("Ingrese el costo total del hospedaje: "))
+costo_alimentacion = float(input("Ingrese el costo total de la alimentacion: "))
+participantes = int(input("Ingrese la cantidad de participantes: "))
+dias = int(input("Ingrese la cantidad de dias del viaje: "))
+
+# --- PROCESO ---
+costo_total = costo_transporte + costo_hospedaje + costo_alimentacion
+costo_por_persona = costo_total / participantes
+costo_diario_grupo = costo_total / dias
+costo_diario_persona = costo_diario_grupo / participantes
+
+# --- SALIDA ---
+print("Costo total del viaje:", round(costo_total, 2))
+print("Costo del viaje por persona:", round(costo_por_persona, 2))
+print("Costo diario del grupo:", round(costo_diario_grupo, 2))
+print("Costo diario por persona:", round(costo_diario_persona, 2))
