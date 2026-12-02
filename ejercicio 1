@@ -1,0 +1,17 @@
+# --- ENTRADA ---
+personas = float(input("Ingrese la cantidad de personas: "))
+arroz_base = float(input("Ingrese los gramos de arroz para 4 personas: "))
+carne_base = float(input("Ingrese los gramos de carne para 4 personas: "))
+salsa_base = float(input("Ingrese los mililitros de salsa para 4 personas: "))
+
+# --- PROCESO ---
+factor_ajuste = personas / 4
+
+arroz_necesario = round(arroz_base * factor_ajuste, 2)
+carne_necesaria = round(carne_base * factor_ajuste, 2)
+salsa_necesaria = round(salsa_base * factor_ajuste, 2)
+
+# --- SALIDA ---
+print("Gramos de arroz necesarios:", arroz_necesario)
+print("Gramos de carne necesarios:", carne_necesaria)
+print("Mililitros de salsa necesarios:", salsa_necesaria)
